@@ -157,4 +157,4 @@ Fontys HBO ICT group project, IN-CST. Hardware, firmware, enclosure and document
 
 ## License
 
-Choose a license before publishing (for example MIT for the code and CC BY 4.0 for the documentation).
+MIT License
