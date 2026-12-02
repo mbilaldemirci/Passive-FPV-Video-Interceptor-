@@ -6,7 +6,7 @@ Inspired by commercial detectors such as Chuyka and Zaruba. Built as a Fontys HB
 
 > **Passive and defensive only.** The device never transmits, jams, decodes encrypted video or interferes with a drone. It listens, like any FPV receiver. Check your local radio regulations before using it.
 
-![Wiring diagram](wiring_diagram_interceptor.png
+![Wiring diagram](lib/wiring_diagram_interceptor.png
 )
 
 ## Current status of the bands
